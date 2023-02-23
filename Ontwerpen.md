@@ -19,6 +19,7 @@ Vervolgens heb ik gekozen voor de selectie "Skill level" die we later hebben toe
 ![image](https://user-images.githubusercontent.com/112856590/220890575-31389869-8c79-49e1-8fe5-91b597cd830a.png)
 
 2. Schets 
+
 ![image](https://user-images.githubusercontent.com/112856590/220892810-ac837d26-161e-45ec-a1b9-539a9e73624d.png)
 
 Maak een breakdown van de schets, bedenk welke data je uit de WHOIS API kan gebruiken voor je ontwerp.
