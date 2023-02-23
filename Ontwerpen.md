@@ -26,8 +26,8 @@ Vervolgens leek het mij leuk om te filteren op "Skill level" die ga ik ondervede
 
 ![image](https://user-images.githubusercontent.com/112856590/220892810-ac837d26-161e-45ec-a1b9-539a9e73624d.png)
 
+### Breakdown Schets
+
+### Hi-Fi ontwerp
 
 
-Maak een breakdown van de schets, bedenk welke data je uit de WHOIS API kan gebruiken voor je ontwerp.
-
-Werk je schets netjes uit in Figma, Illustrator of ga meteen los in de browser.
