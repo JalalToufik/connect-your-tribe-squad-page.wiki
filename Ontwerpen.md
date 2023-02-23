@@ -28,6 +28,9 @@ Vervolgens leek het mij leuk om te filteren op "Skill level" die ga ik ondervede
 
 ### Breakdown Schets
 
+![image](https://user-images.githubusercontent.com/112856590/220969390-3cfc1336-8c3f-4c0e-aa5a-0b19f14b8e7c.png)
+
 ### Hi-Fi ontwerp
 
+<img width="839" alt="Scherm­afbeelding 2023-02-23 om 18 09 48" src="https://user-images.githubusercontent.com/112856590/220979662-598f26e0-b79c-4dc1-a707-2014a0e2fcf7.png">
 
